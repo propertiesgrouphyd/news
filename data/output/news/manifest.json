@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:34:08.305Z",
+  "generatedAt": "2026-12-31T20:34:25.055Z",
   "files": [
     {
       "file": "2026-07-31.json",
@@ -760,6 +760,11 @@
       "file": "2026-12-31.json",
       "size": 73545,
       "sha256": "2564af3b5f7a436b29a046b19f5b4a41b3b8a68741bf4ee2fd43a60ce11d6263"
+    },
+    {
+      "file": "2027-01-01.json",
+      "size": 57712,
+      "sha256": "8b272ba1013613d75f51d8a691a1a2b7cb6354b4fdcf0fe56c96df9e4768b663"
     }
   ]
 }
